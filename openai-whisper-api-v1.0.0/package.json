@@ -1,0 +1,15 @@
+{
+  "name": "openai-whisper-api",
+  "version": "1.0.0",
+  "description": "Transcribe audio via OpenAI Audio Transcriptions API (Whisper).",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.742644",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md",
+    "scripts/transcribe.sh"
+  ],
+  "file_count": 2,
+  "source": "OpenClaw Official"
+}
